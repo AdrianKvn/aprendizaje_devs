@@ -6,4 +6,3 @@ repositorio para grupo de aprendizaje.
 - Practicar conceptos de programación.
 - Compartir ejemplos de código.
 - Resolver retos técnicos en equipo.
-- Documentar aprendizajes y errores (sobre todo errores).
